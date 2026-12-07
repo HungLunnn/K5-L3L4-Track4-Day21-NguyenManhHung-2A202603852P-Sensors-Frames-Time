@@ -1,0 +1,15 @@
+{
+  "tau_xcorr_ms": 101.5,
+  "peak_corr": 0.9957288978238594,
+  "tau_rmse_ms": 101.5,
+  "min_omega_rmse_rad_s": 0.06647059568209941,
+  "n_intervals": 54,
+  "window_s": [
+    15.5,
+    20.9
+  ],
+  "omega_std_turn_rad_s": 0.7173955852015341,
+  "omega_std_straight_rad_s": 0.0008964723014699291,
+  "tau_cp5_estimate_tau_ms": 92.5,
+  "diff_vs_cp5_ms": 9.0
+}
